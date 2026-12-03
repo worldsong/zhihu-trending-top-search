@@ -15,18 +15,18 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Wed Dec 02 2026 13:04:51 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Thu Dec 03 2026 13:44:29 GMT+0800 (China Standard Time) -->
 
-1. [阶跃星辰发布Step5](https://www.zhihu.com/search?q=阶跃星辰发布Step5)
-1. [知乎数据开放平台新玩法](https://www.zhihu.com/search?q=知乎数据开放平台新玩法)
-1. [AI证明黎曼猜想](https://www.zhihu.com/search?q=AI证明黎曼猜想)
-1. [国考难度](https://www.zhihu.com/search?q=国考难度)
+1. [美芯片管制致英伟达GPU积压](https://www.zhihu.com/search?q=美芯片管制致英伟达GPU积压)
 1. [黄仁勋恢复英伟达总裁CEO职务](https://www.zhihu.com/search?q=黄仁勋恢复英伟达总裁CEO职务)
 1. [黄仁勋复职原因](https://www.zhihu.com/search?q=黄仁勋复职原因)
-1. [2027国考](https://www.zhihu.com/search?q=2027国考)
-1. [汪海林称国内影视市场断崖下跌](https://www.zhihu.com/search?q=汪海林称国内影视市场断崖下跌)
 1. [胡兵称50岁后还长高了几厘米](https://www.zhihu.com/search?q=胡兵称50岁后还长高了几厘米)
-1. [178万卖房次日得知拆迁房主反悔](https://www.zhihu.com/search?q=178万卖房次日得知拆迁房主反悔)
+1. [网友称避风塘用味精炸出来](https://www.zhihu.com/search?q=网友称避风塘用味精炸出来)
+1. [全国多地将迎大回暖](https://www.zhihu.com/search?q=全国多地将迎大回暖)
+1. [王楚钦国乒唯一入围体坛榜样男选手](https://www.zhihu.com/search?q=王楚钦国乒唯一入围体坛榜样男选手)
+1. [张水华7周跑7场获6冠1亚](https://www.zhihu.com/search?q=张水华7周跑7场获6冠1亚)
+1. [何洁称艺人赚钱并不多](https://www.zhihu.com/search?q=何洁称艺人赚钱并不多)
+1. [调研称大学生线上敢聊线下沉默](https://www.zhihu.com/search?q=调研称大学生线上敢聊线下沉默)
 
 <!-- END -->
 

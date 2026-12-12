@@ -15,8 +15,9 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sat Dec 12 2026 04:21:20 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sat Dec 12 2026 18:47:22 GMT+0800 (China Standard Time) -->
 
+1. [英语六级](https://www.zhihu.com/search?q=英语六级)
 1. [虞书欣演技](https://www.zhihu.com/search?q=虞书欣演技)
 1. [适当提高退休人员基本养老金](https://www.zhihu.com/search?q=适当提高退休人员基本养老金)
 1. [美联储宣布加息25个基点](https://www.zhihu.com/search?q=美联储宣布加息25个基点)

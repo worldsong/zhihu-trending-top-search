@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sat Dec 12 2026 18:47:22 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sun Dec 13 2026 10:26:04 GMT+0800 (China Standard Time) -->
 
 1. [英语六级](https://www.zhihu.com/search?q=英语六级)
 1. [虞书欣演技](https://www.zhihu.com/search?q=虞书欣演技)
@@ -27,7 +27,6 @@
 1. [巴菲特每天喝5罐可乐](https://www.zhihu.com/search?q=巴菲特每天喝5罐可乐)
 1. [华人在纽约地铁遭殴打致死](https://www.zhihu.com/search?q=华人在纽约地铁遭殴打致死)
 1. [检方为华人厨师遭美未成年殴打致死发声](https://www.zhihu.com/search?q=检方为华人厨师遭美未成年殴打致死发声)
-1. [患者感冒服阿莫西林进ICU](https://www.zhihu.com/search?q=患者感冒服阿莫西林进ICU)
 
 <!-- END -->
 

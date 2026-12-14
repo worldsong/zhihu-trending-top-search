@@ -1,12 +1,5 @@
 [
-  { "query": "虞书欣演技", "display_query": "虞书欣演技" },
-  {
-    "query": "适当提高退休人员基本养老金",
-    "display_query": "适当提高退休人员基本养老金"
-  },
   { "query": "孙颖莎夺女单冠军", "display_query": "孙颖莎夺女单冠军" },
-  { "query": "CPI", "display_query": "CPI" },
-  { "query": "巴菲特每天喝5罐可乐", "display_query": "巴菲特每天喝5罐可乐" },
   {
     "query": "华人在纽约地铁遭殴打致死",
     "display_query": "华人在纽约地铁遭殴打致死"
@@ -23,6 +16,30 @@
     "query": "马斯克王嘉尔刘亦菲等为梁杰财捐款",
     "display_query": "马斯克王嘉尔刘亦菲等为梁杰财捐款"
   },
+  {
+    "query": "中戏演员：片酬一天600没法接",
+    "display_query": "中戏演员：片酬一天600没法接"
+  },
+  { "query": "曝OpenAI解散数学团队", "display_query": "曝OpenAI解散数学团队" },
+  {
+    "query": "尊界V800刹车踏板支架已换金属件",
+    "display_query": "尊界V800刹车踏板支架已换金属件"
+  },
+  {
+    "query": "谷爱凌梁杰财事件发声被指翻车",
+    "display_query": "谷爱凌梁杰财事件发声被指翻车"
+  },
+  {
+    "query": "山东阳谷供暖延误超20天",
+    "display_query": "山东阳谷供暖延误超20天"
+  },
+  { "query": "虞书欣演技", "display_query": "虞书欣演技" },
+  {
+    "query": "适当提高退休人员基本养老金",
+    "display_query": "适当提高退休人员基本养老金"
+  },
+  { "query": "CPI", "display_query": "CPI" },
+  { "query": "巴菲特每天喝5罐可乐", "display_query": "巴菲特每天喝5罐可乐" },
   {
     "query": "马斯克1个月4次公开点赞中国",
     "display_query": "马斯克1个月4次公开点赞中国"

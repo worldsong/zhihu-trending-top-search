@@ -1,9 +1,5 @@
 [
-  { "query": "武汉暴雪", "display_query": "武汉暴雪" },
-  { "query": "虞书欣演技", "display_query": "虞书欣演技" },
-  { "query": "勇士vs灰熊", "display_query": "勇士vs灰熊" },
-  { "query": "尼克斯vs火箭", "display_query": "尼克斯vs火箭" },
-  { "query": "PEL", "display_query": "PEL" },
+  { "query": "知乎2026年度盘点", "display_query": "知乎2026年度盘点" },
   { "query": "F06-PX093-a7d631e4", "display_query": "F06-PX093-a7d631e4" },
   { "query": "隔离回归核对", "display_query": "隔离回归核对" },
   {
@@ -14,5 +10,20 @@
   {
     "query": "波司登旗舰店撤掉谷爱凌封面",
     "display_query": "波司登旗舰店撤掉谷爱凌封面"
-  }
+  },
+  { "query": "2026 重新认识一下", "display_query": "2026 重新认识一下" },
+  {
+    "query": "年轻人抢着降薪入职「大厂幼年体」",
+    "display_query": "年轻人抢着降薪入职「大厂幼年体」"
+  },
+  { "query": "知乎 2026 年度之问", "display_query": "知乎 2026 年度之问" },
+  {
+    "query": "OpenAI发布GPT-6.3 Astra",
+    "display_query": "OpenAI发布GPT-6.3 Astra"
+  },
+  { "query": "武汉暴雪", "display_query": "武汉暴雪" },
+  { "query": "虞书欣演技", "display_query": "虞书欣演技" },
+  { "query": "勇士vs灰熊", "display_query": "勇士vs灰熊" },
+  { "query": "尼克斯vs火箭", "display_query": "尼克斯vs火箭" },
+  { "query": "PEL", "display_query": "PEL" }
 ]

@@ -1,5 +1,9 @@
 [
-  { "query": "云初令", "display_query": "云初令" },
+  {
+    "query": "湖北为何是本轮全国降雪中心",
+    "display_query": "湖北为何是本轮全国降雪中心"
+  },
+  { "query": "红米note18", "display_query": "红米note18" },
   { "query": "F06-PX093-a7d631e4", "display_query": "F06-PX093-a7d631e4" },
   { "query": "隔离回归核对", "display_query": "隔离回归核对" },
   {
@@ -14,6 +18,7 @@
   { "query": "2026 重新认识一下", "display_query": "2026 重新认识一下" },
   { "query": "知乎2026年度盘点", "display_query": "知乎2026年度盘点" },
   { "query": "知乎 2026 年度之问", "display_query": "知乎 2026 年度之问" },
+  { "query": "云初令", "display_query": "云初令" },
   {
     "query": "偷骑同学电动车身亡车主被判赔",
     "display_query": "偷骑同学电动车身亡车主被判赔"

@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Fri Dec 18 2026 23:29:57 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sat Dec 19 2026 04:11:15 GMT+0800 (China Standard Time) -->
 
 1. [DeepSeek崩了](https://www.zhihu.com/search?q=DeepSeek崩了)
 1. [幽灵外卖](https://www.zhihu.com/search?q=幽灵外卖)
@@ -27,23 +27,6 @@
 1. [浙大孙俊涵称解决JEPA难题](https://www.zhihu.com/search?q=浙大孙俊涵称解决JEPA难题)
 1. [OpenAI发布Skydive](https://www.zhihu.com/search?q=OpenAI发布Skydive)
 1. [多家追觅系公司股权被冻结](https://www.zhihu.com/search?q=多家追觅系公司股权被冻结)
-1. [曝哈兰德计划离开曼城](https://www.zhihu.com/search?q=曝哈兰德计划离开曼城)
-1. [博主实测腾势 N9 遭蔚来投诉](https://www.zhihu.com/search?q=博主实测腾势 N9
-   遭蔚来投诉)
-1. [复联5口碑](https://www.zhihu.com/search?q=复联5口碑)
-1. [小米汽车全系冬季续航成绩](https://www.zhihu.com/search?q=小米汽车全系冬季续航成绩)
-1. [美甲状腺癌指南遭百名专家质疑](https://www.zhihu.com/search?q=美甲状腺癌指南遭百名专家质疑)
-1. [武汉大雪](https://www.zhihu.com/search?q=武汉大雪)
-1. [DeepSeek 被曝将在明年 2 月提交 IPO](https://www.zhihu.com/search?q=DeepSeek
-   被曝将在明年 2 月提交 IPO)
-1. [全球变暖会让毛乌素沙地消失吗](https://www.zhihu.com/search?q=全球变暖会让毛乌素沙地消失吗)
-1. [雄鹿vs火箭](https://www.zhihu.com/search?q=雄鹿vs火箭)
-1. [魔术vs骑士](https://www.zhihu.com/search?q=魔术vs骑士)
-1. [咸鱼飞升](https://www.zhihu.com/search?q=咸鱼飞升)
-1. [后会友期](https://www.zhihu.com/search?q=后会友期)
-1. [波司登旗舰店撤掉谷爱凌封面](https://www.zhihu.com/search?q=波司登旗舰店撤掉谷爱凌封面)
-1. [坐飞机带充电宝要求再升级](https://www.zhihu.com/search?q=坐飞机带充电宝要求再升级)
-1. [中东部暴雪预警湖北多地停课](https://www.zhihu.com/search?q=中东部暴雪预警湖北多地停课)
 
 <!-- END -->
 

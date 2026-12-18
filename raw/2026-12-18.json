@@ -1,4 +1,7 @@
 [
+  { "query": "DeepSeek崩了", "display_query": "DeepSeek崩了" },
+  { "query": "幽灵外卖", "display_query": "幽灵外卖" },
+  { "query": "PEL", "display_query": "PEL" },
   { "query": "F06-PX093-a7d631e4", "display_query": "F06-PX093-a7d631e4" },
   { "query": "隔离回归核对", "display_query": "隔离回归核对" },
   {
@@ -11,6 +14,10 @@
     "display_query": "浙大孙俊涵称解决JEPA难题"
   },
   { "query": "OpenAI发布Skydive", "display_query": "OpenAI发布Skydive" },
+  {
+    "query": "多家追觅系公司股权被冻结",
+    "display_query": "多家追觅系公司股权被冻结"
+  },
   { "query": "曝哈兰德计划离开曼城", "display_query": "曝哈兰德计划离开曼城" },
   {
     "query": "博主实测腾势 N9 遭蔚来投诉",

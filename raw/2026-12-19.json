@@ -1,9 +1,31 @@
 [
-  { "query": "歌手2027名单", "display_query": "歌手2027名单" },
-  { "query": "哈尔滨红肠还能吃吗", "display_query": "哈尔滨红肠还能吃吗" },
   { "query": "DeepSeek崩了", "display_query": "DeepSeek崩了" },
+  { "query": "幽灵外卖", "display_query": "幽灵外卖" },
+  {
+    "query": "官方通报西安赛格商场人员坠楼",
+    "display_query": "官方通报西安赛格商场人员坠楼"
+  },
+  {
+    "query": "西安赛格一商户负责人坠亡",
+    "display_query": "西安赛格一商户负责人坠亡"
+  },
+  { "query": "PEL", "display_query": "PEL" },
+  {
+    "query": "官方通报西安赛格商场坠楼案",
+    "display_query": "官方通报西安赛格商场坠楼案"
+  },
+  {
+    "query": "赛格商场坠亡事件排除刑事案件",
+    "display_query": "赛格商场坠亡事件排除刑事案件"
+  },
+  {
+    "query": "赛格单方面认定违约金核算基数",
+    "display_query": "赛格单方面认定违约金核算基数"
+  },
   { "query": "F06-PX093-a7d631e4", "display_query": "F06-PX093-a7d631e4" },
   { "query": "隔离回归核对", "display_query": "隔离回归核对" },
+  { "query": "歌手2027名单", "display_query": "歌手2027名单" },
+  { "query": "哈尔滨红肠还能吃吗", "display_query": "哈尔滨红肠还能吃吗" },
   {
     "query": "OpenAI连发12篇重大数学猜想研究手稿",
     "display_query": "OpenAI连发12篇重大数学猜想研究手稿"
@@ -18,8 +40,6 @@
     "query": "347万考研人即将奔赴考场",
     "display_query": "347万考研人即将奔赴考场"
   },
-  { "query": "幽灵外卖", "display_query": "幽灵外卖" },
-  { "query": "PEL", "display_query": "PEL" },
   {
     "query": "多家追觅系公司股权被冻结",
     "display_query": "多家追觅系公司股权被冻结"

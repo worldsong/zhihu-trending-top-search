@@ -1,7 +1,7 @@
 [
+  { "query": "歌手2027名单", "display_query": "歌手2027名单" },
+  { "query": "哈尔滨红肠还能吃吗", "display_query": "哈尔滨红肠还能吃吗" },
   { "query": "DeepSeek崩了", "display_query": "DeepSeek崩了" },
-  { "query": "幽灵外卖", "display_query": "幽灵外卖" },
-  { "query": "PEL", "display_query": "PEL" },
   { "query": "F06-PX093-a7d631e4", "display_query": "F06-PX093-a7d631e4" },
   { "query": "隔离回归核对", "display_query": "隔离回归核对" },
   {
@@ -18,6 +18,8 @@
     "query": "347万考研人即将奔赴考场",
     "display_query": "347万考研人即将奔赴考场"
   },
+  { "query": "幽灵外卖", "display_query": "幽灵外卖" },
+  { "query": "PEL", "display_query": "PEL" },
   {
     "query": "多家追觅系公司股权被冻结",
     "display_query": "多家追觅系公司股权被冻结"

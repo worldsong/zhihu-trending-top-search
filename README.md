@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sat Dec 19 2026 23:14:01 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sun Dec 20 2026 03:23:11 GMT+0800 (China Standard Time) -->
 
 1. [DeepSeek崩了](https://www.zhihu.com/search?q=DeepSeek崩了)
 1. [幽灵外卖](https://www.zhihu.com/search?q=幽灵外卖)
@@ -27,14 +27,6 @@
 1. [赛格单方面认定违约金核算基数](https://www.zhihu.com/search?q=赛格单方面认定违约金核算基数)
 1. [F06-PX093-a7d631e4](https://www.zhihu.com/search?q=F06-PX093-a7d631e4)
 1. [隔离回归核对](https://www.zhihu.com/search?q=隔离回归核对)
-1. [歌手2027名单](https://www.zhihu.com/search?q=歌手2027名单)
-1. [哈尔滨红肠还能吃吗](https://www.zhihu.com/search?q=哈尔滨红肠还能吃吗)
-1. [OpenAI连发12篇重大数学猜想研究手稿](https://www.zhihu.com/search?q=OpenAI连发12篇重大数学猜想研究手稿)
-1. [知乎开放平台找选题](https://www.zhihu.com/search?q=知乎开放平台找选题)
-1. [浙大孙俊涵称解决JEPA难题](https://www.zhihu.com/search?q=浙大孙俊涵称解决JEPA难题)
-1. [OpenAI发布Skydive](https://www.zhihu.com/search?q=OpenAI发布Skydive)
-1. [347万考研人即将奔赴考场](https://www.zhihu.com/search?q=347万考研人即将奔赴考场)
-1. [多家追觅系公司股权被冻结](https://www.zhihu.com/search?q=多家追觅系公司股权被冻结)
 
 <!-- END -->
 

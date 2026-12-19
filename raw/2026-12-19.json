@@ -15,6 +15,10 @@
   },
   { "query": "OpenAI发布Skydive", "display_query": "OpenAI发布Skydive" },
   {
+    "query": "347万考研人即将奔赴考场",
+    "display_query": "347万考研人即将奔赴考场"
+  },
+  {
     "query": "多家追觅系公司股权被冻结",
     "display_query": "多家追觅系公司股权被冻结"
   }

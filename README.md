@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sat Dec 19 2026 04:11:15 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sat Dec 19 2026 11:31:20 GMT+0800 (China Standard Time) -->
 
 1. [DeepSeek崩了](https://www.zhihu.com/search?q=DeepSeek崩了)
 1. [幽灵外卖](https://www.zhihu.com/search?q=幽灵外卖)
@@ -26,6 +26,7 @@
 1. [知乎开放平台找选题](https://www.zhihu.com/search?q=知乎开放平台找选题)
 1. [浙大孙俊涵称解决JEPA难题](https://www.zhihu.com/search?q=浙大孙俊涵称解决JEPA难题)
 1. [OpenAI发布Skydive](https://www.zhihu.com/search?q=OpenAI发布Skydive)
+1. [347万考研人即将奔赴考场](https://www.zhihu.com/search?q=347万考研人即将奔赴考场)
 1. [多家追觅系公司股权被冻结](https://www.zhihu.com/search?q=多家追觅系公司股权被冻结)
 
 <!-- END -->

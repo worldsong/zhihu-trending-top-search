@@ -1,6 +1,4 @@
 [
-  { "query": "DeepSeek崩了", "display_query": "DeepSeek崩了" },
-  { "query": "幽灵外卖", "display_query": "幽灵外卖" },
   {
     "query": "官方通报西安赛格商场人员坠楼",
     "display_query": "官方通报西安赛格商场人员坠楼"
@@ -9,7 +7,6 @@
     "query": "西安赛格一商户负责人坠亡",
     "display_query": "西安赛格一商户负责人坠亡"
   },
-  { "query": "PEL", "display_query": "PEL" },
   {
     "query": "官方通报西安赛格商场坠楼案",
     "display_query": "官方通报西安赛格商场坠楼案"
@@ -24,5 +21,16 @@
   },
   { "query": "疍家风云", "display_query": "疍家风云" },
   { "query": "F06-PX093-a7d631e4", "display_query": "F06-PX093-a7d631e4" },
-  { "query": "隔离回归核对", "display_query": "隔离回归核对" }
+  { "query": "隔离回归核对", "display_query": "隔离回归核对" },
+  {
+    "query": "哈尔滨一屠宰厂宰销濒死病猪",
+    "display_query": "哈尔滨一屠宰厂宰销濒死病猪"
+  },
+  {
+    "query": "山东三家肉企被曝病猪进场",
+    "display_query": "山东三家肉企被曝病猪进场"
+  },
+  { "query": "DeepSeek崩了", "display_query": "DeepSeek崩了" },
+  { "query": "幽灵外卖", "display_query": "幽灵外卖" },
+  { "query": "PEL", "display_query": "PEL" }
 ]

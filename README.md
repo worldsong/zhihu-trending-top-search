@@ -15,19 +15,21 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Mon Dec 21 2026 08:48:16 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 21 2026 14:32:31 GMT+0800 (China Standard Time) -->
 
-1. [DeepSeek崩了](https://www.zhihu.com/search?q=DeepSeek崩了)
-1. [幽灵外卖](https://www.zhihu.com/search?q=幽灵外卖)
 1. [官方通报西安赛格商场人员坠楼](https://www.zhihu.com/search?q=官方通报西安赛格商场人员坠楼)
 1. [西安赛格一商户负责人坠亡](https://www.zhihu.com/search?q=西安赛格一商户负责人坠亡)
-1. [PEL](https://www.zhihu.com/search?q=PEL)
 1. [官方通报西安赛格商场坠楼案](https://www.zhihu.com/search?q=官方通报西安赛格商场坠楼案)
 1. [赛格商场坠亡事件排除刑事案件](https://www.zhihu.com/search?q=赛格商场坠亡事件排除刑事案件)
 1. [赛格单方面认定违约金核算基数](https://www.zhihu.com/search?q=赛格单方面认定违约金核算基数)
 1. [疍家风云](https://www.zhihu.com/search?q=疍家风云)
 1. [F06-PX093-a7d631e4](https://www.zhihu.com/search?q=F06-PX093-a7d631e4)
 1. [隔离回归核对](https://www.zhihu.com/search?q=隔离回归核对)
+1. [哈尔滨一屠宰厂宰销濒死病猪](https://www.zhihu.com/search?q=哈尔滨一屠宰厂宰销濒死病猪)
+1. [山东三家肉企被曝病猪进场](https://www.zhihu.com/search?q=山东三家肉企被曝病猪进场)
+1. [DeepSeek崩了](https://www.zhihu.com/search?q=DeepSeek崩了)
+1. [幽灵外卖](https://www.zhihu.com/search?q=幽灵外卖)
+1. [PEL](https://www.zhihu.com/search?q=PEL)
 
 <!-- END -->
 

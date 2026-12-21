@@ -1,0 +1,27 @@
+[
+  { "query": "考研结束", "display_query": "考研结束" },
+  { "query": "星光大赏", "display_query": "星光大赏" },
+  { "query": "阿森纳vs曼联", "display_query": "阿森纳vs曼联" },
+  { "query": "土耳其发生5.5级地震", "display_query": "土耳其发生5.5级地震" },
+  {
+    "query": "官方通报西安赛格商场人员坠楼",
+    "display_query": "官方通报西安赛格商场人员坠楼"
+  },
+  {
+    "query": "西安赛格一商户负责人坠亡",
+    "display_query": "西安赛格一商户负责人坠亡"
+  },
+  {
+    "query": "官方通报西安赛格商场坠楼案",
+    "display_query": "官方通报西安赛格商场坠楼案"
+  },
+  {
+    "query": "赛格商场坠亡事件排除刑事案件",
+    "display_query": "赛格商场坠亡事件排除刑事案件"
+  },
+  {
+    "query": "赛格单方面认定违约金核算基数",
+    "display_query": "赛格单方面认定违约金核算基数"
+  },
+  { "query": "疍家风云", "display_query": "疍家风云" }
+]

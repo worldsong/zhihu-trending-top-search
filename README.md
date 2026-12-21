@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Tue Dec 22 2026 00:22:18 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Tue Dec 22 2026 07:19:06 GMT+0800 (China Standard Time) -->
 
 1. [考研结束](https://www.zhihu.com/search?q=考研结束)
 1. [星光大赏](https://www.zhihu.com/search?q=星光大赏)

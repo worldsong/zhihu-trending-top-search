@@ -1,8 +1,4 @@
 [
-  { "query": "考研结束", "display_query": "考研结束" },
-  { "query": "星光大赏", "display_query": "星光大赏" },
-  { "query": "阿森纳vs曼联", "display_query": "阿森纳vs曼联" },
-  { "query": "土耳其发生5.5级地震", "display_query": "土耳其发生5.5级地震" },
   {
     "query": "官方通报西安赛格商场人员坠楼",
     "display_query": "官方通报西安赛格商场人员坠楼"
@@ -23,5 +19,23 @@
     "query": "赛格单方面认定违约金核算基数",
     "display_query": "赛格单方面认定违约金核算基数"
   },
+  { "query": "F06-PX093-a7d631e4", "display_query": "F06-PX093-a7d631e4" },
+  { "query": "隔离回归核对", "display_query": "隔离回归核对" },
+  {
+    "query": "哈尔滨一屠宰厂宰销濒死病猪",
+    "display_query": "哈尔滨一屠宰厂宰销濒死病猪"
+  },
+  {
+    "query": "山东三家肉企被曝病猪进场",
+    "display_query": "山东三家肉企被曝病猪进场"
+  },
+  {
+    "query": "Anthropic发布生物猜想邀验证",
+    "display_query": "Anthropic发布生物猜想邀验证"
+  },
+  { "query": "考研结束", "display_query": "考研结束" },
+  { "query": "星光大赏", "display_query": "星光大赏" },
+  { "query": "阿森纳vs曼联", "display_query": "阿森纳vs曼联" },
+  { "query": "土耳其发生5.5级地震", "display_query": "土耳其发生5.5级地震" },
   { "query": "疍家风云", "display_query": "疍家风云" }
 ]

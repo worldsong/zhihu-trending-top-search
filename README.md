@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Thu Dec 24 2026 02:18:21 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Thu Dec 24 2026 07:34:53 GMT+0800 (China Standard Time) -->
 
 1. [黑人斯内普争议](https://www.zhihu.com/search?q=黑人斯内普争议)
 1. [F06-PX093-a7d631e4](https://www.zhihu.com/search?q=F06-PX093-a7d631e4)

@@ -1,8 +1,4 @@
 [
-  { "query": "勇士vs快船", "display_query": "勇士vs快船" },
-  { "query": "独行侠vs勇士", "display_query": "独行侠vs勇士" },
-  { "query": "中国金球奖", "display_query": "中国金球奖" },
-  { "query": "后会友期", "display_query": "后会友期" },
   {
     "query": "OpenAI发布GPT-6.3 Astra",
     "display_query": "OpenAI发布GPT-6.3 Astra"
@@ -11,7 +7,19 @@
     "query": "浙大孙俊涵称解决JEPA难题",
     "display_query": "浙大孙俊涵称解决JEPA难题"
   },
-  { "query": "明日乐园", "display_query": "明日乐园" },
+  {
+    "query": "尊界V800事件调查结果发布",
+    "display_query": "尊界V800事件调查结果发布"
+  },
+  {
+    "query": "江淮汽车就尊界一事致歉",
+    "display_query": "江淮汽车就尊界一事致歉"
+  },
+  {
+    "query": "江淮汽车召回25321辆尊界",
+    "display_query": "江淮汽车召回25321辆尊界"
+  },
+  { "query": "尊界发布召回补偿方案", "display_query": "尊界发布召回补偿方案" },
   {
     "query": "上海统一监管出租车网约车",
     "display_query": "上海统一监管出租车网约车"
@@ -20,6 +28,16 @@
     "query": "87版红楼梦晴雯饰演者安雯去世",
     "display_query": "87版红楼梦晴雯饰演者安雯去世"
   },
+  { "query": "知乎年度视频上线啦", "display_query": "知乎年度视频上线啦" },
+  {
+    "query": "张雪峰安葬仪式在安吉举行",
+    "display_query": "张雪峰安葬仪式在安吉举行"
+  },
+  { "query": "勇士vs快船", "display_query": "勇士vs快船" },
+  { "query": "独行侠vs勇士", "display_query": "独行侠vs勇士" },
+  { "query": "中国金球奖", "display_query": "中国金球奖" },
+  { "query": "后会友期", "display_query": "后会友期" },
+  { "query": "明日乐园", "display_query": "明日乐园" },
   {
     "query": "OpenAI内部AI给自己办婚礼训练女儿",
     "display_query": "OpenAI内部AI给自己办婚礼训练女儿"

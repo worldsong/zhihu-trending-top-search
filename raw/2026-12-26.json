@@ -1,8 +1,8 @@
 [
-  { "query": "92号汽油重回7元时代", "display_query": "92号汽油重回7元时代" },
+  { "query": "央视起底社保挂靠代缴", "display_query": "央视起底社保挂靠代缴" },
   {
-    "query": "国家邮政局约谈中通快递",
-    "display_query": "国家邮政局约谈中通快递"
+    "query": "孟加拉国为何选中歼10CE",
+    "display_query": "孟加拉国为何选中歼10CE"
   },
   { "query": "圣诞树", "display_query": "圣诞树" },
   { "query": "恋与深空", "display_query": "恋与深空" },
@@ -20,5 +20,10 @@
   {
     "query": "尊界V800事件调查结果发布",
     "display_query": "尊界V800事件调查结果发布"
+  },
+  { "query": "92号汽油重回7元时代", "display_query": "92号汽油重回7元时代" },
+  {
+    "query": "国家邮政局约谈中通快递",
+    "display_query": "国家邮政局约谈中通快递"
   }
 ]

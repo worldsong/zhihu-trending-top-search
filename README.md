@@ -15,7 +15,7 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sat Dec 26 2026 22:30:14 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Sun Dec 27 2026 03:10:13 GMT+0800 (China Standard Time) -->
 
 1. [92号汽油重回7元时代](https://www.zhihu.com/search?q=92号汽油重回7元时代)
 1. [圣诞树](https://www.zhihu.com/search?q=圣诞树)
@@ -24,16 +24,9 @@
 1. [后会友期](https://www.zhihu.com/search?q=后会友期)
 1. [浙大孙俊涵称解决JEPA难题](https://www.zhihu.com/search?q=浙大孙俊涵称解决JEPA难题)
 1. [喜人奇妙夜3](https://www.zhihu.com/search?q=喜人奇妙夜3)
-1. [我的好奇物种卡](https://www.zhihu.com/search?q=我的好奇物种卡)
+1. [好奇物种卡](https://www.zhihu.com/search?q=好奇物种卡)
 1. [为什么羽绒服不用鸡绒](https://www.zhihu.com/search?q=为什么羽绒服不用鸡绒)
 1. [新聊斋](https://www.zhihu.com/search?q=新聊斋)
-1. [国家邮政局约谈中通快递](https://www.zhihu.com/search?q=国家邮政局约谈中通快递)
-1. [尊界V800事件调查结果发布](https://www.zhihu.com/search?q=尊界V800事件调查结果发布)
-1. [江淮汽车就尊界一事致歉](https://www.zhihu.com/search?q=江淮汽车就尊界一事致歉)
-1. [央视起底社保挂靠代缴](https://www.zhihu.com/search?q=央视起底社保挂靠代缴)
-1. [孟加拉国为何选中歼10CE](https://www.zhihu.com/search?q=孟加拉国为何选中歼10CE)
-1. [OpenAI发布GPT-6.3 Astra](https://www.zhihu.com/search?q=OpenAI发布GPT-6.3
-   Astra)
 
 <!-- END -->
 

@@ -15,18 +15,18 @@
 ## 今日热搜榜
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Sun Dec 27 2026 18:45:51 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Mon Dec 28 2026 01:08:55 GMT+0800 (China Standard Time) -->
 
 1. [92号汽油重回7元时代](https://www.zhihu.com/search?q=92号汽油重回7元时代)
 1. [圣诞树](https://www.zhihu.com/search?q=圣诞树)
 1. [恋与深空](https://www.zhihu.com/search?q=恋与深空)
 1. [缩量](https://www.zhihu.com/search?q=缩量)
 1. [后会友期](https://www.zhihu.com/search?q=后会友期)
-1. [浙大孙俊涵称解决JEPA难题](https://www.zhihu.com/search?q=浙大孙俊涵称解决JEPA难题)
 1. [喜人奇妙夜3](https://www.zhihu.com/search?q=喜人奇妙夜3)
-1. [好奇物种卡](https://www.zhihu.com/search?q=好奇物种卡)
 1. [为什么羽绒服不用鸡绒](https://www.zhihu.com/search?q=为什么羽绒服不用鸡绒)
 1. [新聊斋](https://www.zhihu.com/search?q=新聊斋)
+1. [郭二娃被执行死刑](https://www.zhihu.com/search?q=郭二娃被执行死刑)
+1. [赛力斯新申请三枚问界商标](https://www.zhihu.com/search?q=赛力斯新申请三枚问界商标)
 
 <!-- END -->
 

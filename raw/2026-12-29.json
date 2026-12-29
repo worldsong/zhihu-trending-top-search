@@ -1,19 +1,18 @@
 [
   {
-    "query": "胃镜正常一个月后确诊胃癌晚期",
-    "display_query": "胃镜正常一个月后确诊胃癌晚期"
+    "query": "当国产新能源车集体冲向「532」",
+    "display_query": "当国产新能源车集体冲向「532」"
   },
-  { "query": "解锁我的知乎好奇物种", "display_query": "解锁我的知乎好奇物种" },
+  {
+    "query": "字节跳动三季度辞退86人",
+    "display_query": "字节跳动三季度辞退86人"
+  },
+  {
+    "query": "黄斌疑用公司4亿买ETF亏1亿",
+    "display_query": "黄斌疑用公司4亿买ETF亏1亿"
+  },
   { "query": "许飞厉娜没和好", "display_query": "许飞厉娜没和好" },
   { "query": "剧版《哈利波特》开播", "display_query": "剧版《哈利波特》开播" },
-  {
-    "query": "柳叶刀称奥司他韦或增加死亡风险",
-    "display_query": "柳叶刀称奥司他韦或增加死亡风险"
-  },
-  {
-    "query": "Token制造校园新不平等",
-    "display_query": "Token制造校园新不平等"
-  },
   {
     "query": "尊界 S800 被曝高速行驶时护板疑似脱落",
     "display_query": "尊界 S800 被曝高速行驶时护板疑似脱落"
@@ -24,6 +23,23 @@
     "display_query": "追光新片林冲风雪山神庙口碑"
   },
   { "query": "乒超联赛空座率近九成", "display_query": "乒超联赛空座率近九成" },
+  {
+    "query": "多家银企直联账户遭AI攻击",
+    "display_query": "多家银企直联账户遭AI攻击"
+  },
+  {
+    "query": "胃镜正常一个月后确诊胃癌晚期",
+    "display_query": "胃镜正常一个月后确诊胃癌晚期"
+  },
+  { "query": "解锁我的知乎好奇物种", "display_query": "解锁我的知乎好奇物种" },
+  {
+    "query": "柳叶刀称奥司他韦或增加死亡风险",
+    "display_query": "柳叶刀称奥司他韦或增加死亡风险"
+  },
+  {
+    "query": "Token制造校园新不平等",
+    "display_query": "Token制造校园新不平等"
+  },
   { "query": "仙逆", "display_query": "仙逆" },
   { "query": "PEL", "display_query": "PEL" },
   { "query": "缩量", "display_query": "缩量" },

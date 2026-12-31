@@ -1,6 +1,26 @@
 [
   { "query": "央视跨年晚会", "display_query": "央视跨年晚会" },
+  { "query": "绝区零", "display_query": "绝区零" },
+  { "query": "火场追凶", "display_query": "火场追凶" },
   { "query": "解锁我的知乎好奇物种", "display_query": "解锁我的知乎好奇物种" },
+  { "query": "追觅再获巨额贷款", "display_query": "追觅再获巨额贷款" },
+  {
+    "query": "比亚迪称现售L3架构车无法OTA升级至L3",
+    "display_query": "比亚迪称现售L3架构车无法OTA升级至L3"
+  },
+  {
+    "query": "智界计时车海口马拉松赛道趴窝",
+    "display_query": "智界计时车海口马拉松赛道趴窝"
+  },
+  { "query": "陕西34岁高中教师坠亡", "display_query": "陕西34岁高中教师坠亡" },
+  {
+    "query": "DeepSeek刘胜与发表年终总结",
+    "display_query": "DeepSeek刘胜与发表年终总结"
+  },
+  {
+    "query": "MCN用假树假果搭假果园带货",
+    "display_query": "MCN用假树假果搭假果园带货"
+  },
   { "query": "比亚迪匈牙利工厂停产", "display_query": "比亚迪匈牙利工厂停产" },
   {
     "query": "北大院士团队论文被质疑造假",
@@ -11,21 +31,8 @@
     "display_query": "蒙古国79%国土遭白灾覆盖"
   },
   {
-    "query": "比亚迪称现售L3架构车无法OTA升级至L3",
-    "display_query": "比亚迪称现售L3架构车无法OTA升级至L3"
-  },
-  {
     "query": "深圳100女子冠军因充电线被取消成绩",
     "display_query": "深圳100女子冠军因充电线被取消成绩"
-  },
-  { "query": "陕西34岁高中教师坠亡", "display_query": "陕西34岁高中教师坠亡" },
-  {
-    "query": "DeepSeek刘胜与发表年终总结",
-    "display_query": "DeepSeek刘胜与发表年终总结"
-  },
-  {
-    "query": "MCN用假树假果搭假果园带货",
-    "display_query": "MCN用假树假果搭假果园带货"
   },
   {
     "query": "多家银企直联账户遭AI攻击",
